@@ -16,7 +16,7 @@ class Overwatch
         $data = [];
 
         foreach ($configs as $config) {
-            $class = new $config();
+            $class = new $config;
             $key = defined($class::KEY) ? $class::KEY : Str::snake(class_basename($config));
 
             try {
