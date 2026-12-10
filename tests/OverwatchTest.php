@@ -3,10 +3,10 @@
 use Illuminate\Encryption\Encrypter;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Str;
-use Modernmcguire\Overwatch\Metrics\LaravelVersion;
-use Modernmcguire\Overwatch\Metrics\PhpVersion;
-use Modernmcguire\Overwatch\Overwatch;
-use Modernmcguire\Overwatch\Tests\Fixtures\TotalUsers;
+use ModernMcGuire\Overwatch\Metrics\LaravelVersion;
+use ModernMcGuire\Overwatch\Metrics\PhpVersion;
+use ModernMcGuire\Overwatch\Overwatch;
+use ModernMcGuire\Overwatch\Tests\Fixtures\TotalUsers;
 
 it('can run metrics', function () {
     config([

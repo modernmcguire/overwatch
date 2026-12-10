@@ -1,6 +1,6 @@
 <?php
 
-namespace Modernmcguire\Overwatch\Metrics;
+namespace ModernMcGuire\Overwatch\Metrics;
 
 abstract class Metric
 {

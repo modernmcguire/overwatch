@@ -38,13 +38,16 @@
     },
     "autoload": {
         "psr-4": {
-            "Modernmcguire\\Overwatch\\": "src/",
-            "Modernmcguire\\Overwatch\\Database\\Factories\\": "database/factories/"
-        }
+            "ModernMcGuire\\Overwatch\\": "src/",
+            "ModernMcGuire\\Overwatch\\Database\\Factories\\": "database/factories/"
+        },
+        "files": [
+            "src/legacy-namespace.php"
+        ]
     },
     "autoload-dev": {
         "psr-4": {
-            "Modernmcguire\\Overwatch\\Tests\\": "tests/"
+            "ModernMcGuire\\Overwatch\\Tests\\": "tests/"
         }
     },
     "scripts": {
@@ -64,10 +67,10 @@
     "extra": {
         "laravel": {
             "providers": [
-                "Modernmcguire\\Overwatch\\OverwatchServiceProvider"
+                "ModernMcGuire\\Overwatch\\OverwatchServiceProvider"
             ],
             "aliases": {
-                "Overwatch": "Modernmcguire\\Overwatch\\Facades\\Overwatch"
+                "Overwatch": "ModernMcGuire\\Overwatch\\Facades\\Overwatch"
             }
         }
     },

@@ -1,6 +1,6 @@
 <?php
 
-namespace Modernmcguire\Overwatch\Database\Factories;
+namespace ModernMcGuire\Overwatch\Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
 

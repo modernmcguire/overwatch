@@ -1,8 +1,8 @@
 <?php
 
-namespace Modernmcguire\Overwatch\Tests\Fixtures;
+namespace ModernMcGuire\Overwatch\Tests\Fixtures;
 
-use Modernmcguire\Overwatch\Metrics\Metric;
+use ModernMcGuire\Overwatch\Metrics\Metric;
 
 class TotalUsers extends Metric
 {
