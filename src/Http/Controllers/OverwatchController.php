@@ -1,6 +1,6 @@
 <?php
 
-namespace Modernmcguire\Overwatch\Http\Controllers;
+namespace ModernMcGuire\Overwatch\Http\Controllers;
 
 use Exception;
 use Illuminate\Encryption\Encrypter;
@@ -8,7 +8,7 @@ use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Routing\Controller;
 use Illuminate\Support\Carbon;
-use Modernmcguire\Overwatch\Overwatch;
+use ModernMcGuire\Overwatch\Overwatch;
 
 class OverwatchController extends Controller
 {

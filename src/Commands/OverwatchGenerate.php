@@ -1,6 +1,6 @@
 <?php
 
-namespace Modernmcguire\Overwatch\Commands;
+namespace ModernMcGuire\Overwatch\Commands;
 
 use Illuminate\Console\Command;
 use Illuminate\Encryption\Encrypter;

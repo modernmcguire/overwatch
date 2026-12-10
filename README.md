@@ -30,8 +30,8 @@ This is the contents of the published config file which will include the laravel
 ```php
 <?php
 
-use Modernmcguire\Overwatch\Metrics\PhpVersion;
-use Modernmcguire\Overwatch\Metrics\LaravelVersion;
+use ModernMcGuire\Overwatch\Metrics\PhpVersion;
+use ModernMcGuire\Overwatch\Metrics\LaravelVersion;
 
 return [
 
@@ -52,7 +52,7 @@ Overwatch works by querying your application for Metrics that you want to track.
 
 namespace App\Metrics;
 
-use Modernmcguire\Overwatch\Metric;
+use ModernMcGuire\Overwatch\Metric;
 
 class TotalUsers extends Metric
 {
@@ -70,7 +70,7 @@ By default the metric will be snake cased and returned as a string. You can cust
 
 namespace App\Metrics;
 
-use Modernmcguire\Overwatch\Metric;
+use ModernMcGuire\Overwatch\Metric;
 
 class TotalUsers extends Metric
 {
@@ -89,8 +89,8 @@ Now that you have a new metric to watch, let's add it to your config.
 <?php
 
 use App\Metric\TotalUsers;
-use Modernmcguire\Overwatch\Metrics\PhpVersion;
-use Modernmcguire\Overwatch\Metrics\LaravelVersion;
+use ModernMcGuire\Overwatch\Metrics\PhpVersion;
+use ModernMcGuire\Overwatch\Metrics\LaravelVersion;
 
 return [
     'metrics' => [
