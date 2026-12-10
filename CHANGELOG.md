@@ -2,6 +2,18 @@
 
 All notable changes to `overwatch` will be documented in this file.
 
+## 1.4.1 - 2026-12-10
+
+Patch for apps still on `^1.x`.
+
+### Fixed
+
+- **Namespace casing.** The package namespace is now `ModernMcGuire\Overwatch`, matching our other packages (e.g. MailThief). The old `Modernmcguire\Overwatch` spelling made Laravel Wayfinder generate clashing `actions/Modernmcguire` and `actions/ModernMcGuire` folders on case-insensitive filesystems (macOS), leaving a broken `./Overwatch` import and a TypeScript error.
+
+### Upgrading
+
+Nothing to do. `composer update modernmcguire/overwatch` and you're set. Code that still references `Modernmcguire\Overwatch\...` (custom metrics, published config) keeps working through a small autoloader shim, so this isn't a breaking change. Switching to the new casing is recommended. If your app uses Wayfinder, run `php artisan wayfinder:generate` (or restart Vite) after updating.
+
 ## 2.0.0 - Laravel 11, 12 & 13 support - 2026-08-28
 
 Adds Laravel 13 support, tightens the version constraints, and fixes three things that were quietly broken. **This is a major release — see Upgrading below.**
