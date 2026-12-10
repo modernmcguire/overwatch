@@ -1,9 +1,9 @@
 <?php
 
-namespace Modernmcguire\Overwatch\Commands;
+namespace ModernMcGuire\Overwatch\Commands;
 
 use Illuminate\Console\Command;
-use Modernmcguire\Overwatch\Overwatch;
+use ModernMcGuire\Overwatch\Overwatch;
 
 class OverwatchMetrics extends Command
 {

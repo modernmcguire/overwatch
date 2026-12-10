@@ -1,6 +1,6 @@
 <?php
 
-namespace Modernmcguire\Overwatch;
+namespace ModernMcGuire\Overwatch;
 
 use Illuminate\Support\Str;
 

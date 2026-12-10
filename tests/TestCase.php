@@ -1,9 +1,9 @@
 <?php
 
-namespace Modernmcguire\Overwatch\Tests;
+namespace ModernMcGuire\Overwatch\Tests;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
-use Modernmcguire\Overwatch\OverwatchServiceProvider;
+use ModernMcGuire\Overwatch\OverwatchServiceProvider;
 use Orchestra\Testbench\TestCase as Orchestra;
 
 class TestCase extends Orchestra
@@ -13,7 +13,7 @@ class TestCase extends Orchestra
         parent::setUp();
 
         Factory::guessFactoryNamesUsing(
-            fn (string $modelName) => 'Modernmcguire\\Overwatch\\Database\\Factories\\'.class_basename($modelName).'Factory'
+            fn (string $modelName) => 'ModernMcGuire\\Overwatch\\Database\\Factories\\'.class_basename($modelName).'Factory'
         );
     }
 

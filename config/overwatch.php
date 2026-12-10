@@ -1,7 +1,7 @@
 <?php
 
-use Modernmcguire\Overwatch\Metrics\LaravelVersion;
-use Modernmcguire\Overwatch\Metrics\PhpVersion;
+use ModernMcGuire\Overwatch\Metrics\LaravelVersion;
+use ModernMcGuire\Overwatch\Metrics\PhpVersion;
 
 return [
 

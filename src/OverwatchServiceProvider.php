@@ -1,9 +1,9 @@
 <?php
 
-namespace Modernmcguire\Overwatch;
+namespace ModernMcGuire\Overwatch;
 
-use Modernmcguire\Overwatch\Commands\OverwatchGenerate;
-use Modernmcguire\Overwatch\Commands\OverwatchMetrics;
+use ModernMcGuire\Overwatch\Commands\OverwatchGenerate;
+use ModernMcGuire\Overwatch\Commands\OverwatchMetrics;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
 

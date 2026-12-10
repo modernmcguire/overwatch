@@ -1,16 +1,16 @@
 <?php
 
-namespace Modernmcguire\Overwatch\Facades;
+namespace ModernMcGuire\Overwatch\Facades;
 
 use Illuminate\Support\Facades\Facade;
 
 /**
- * @see \Modernmcguire\Overwatch\Overwatch
+ * @see \ModernMcGuire\Overwatch\Overwatch
  */
 class Overwatch extends Facade
 {
     protected static function getFacadeAccessor()
     {
-        return \Modernmcguire\Overwatch\Overwatch::class;
+        return \ModernMcGuire\Overwatch\Overwatch::class;
     }
 }
